@@ -1,0 +1,9 @@
+[project]
+name = "exportsaathi-backend"
+version = "1.0.0"
+description = "ExportSaathi AI — FastAPI + Multi-Agent First-Export Assistance Platform"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

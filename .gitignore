@@ -1,0 +1,38 @@
+# Environments & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+backend/exportsaathi.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Frontend / Node
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+.output/
+npm-debug.log*
+
+# Eve / Local Tooling
+.eve/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+*.zip
